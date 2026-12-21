@@ -53,16 +53,15 @@ Koma calcula cuántas piezas de cada platillo puedes vender con el stock de sus 
 
 ## Capturas
 
-<!--
-Sustituir por las capturas reales tomadas con la demo (demo.ps1):
 | Venta | Cocina |
 |---|---|
-| ![Venta](docs/img/venta.png) | ![Cocina](docs/img/cocina.png) |
-| Inventario por recetas | Ticket y reportes |
-| ![Inventario](docs/img/inventario.png) | ![Ticket](docs/img/ticket.png) |
--->
-
-*Próximamente.*
+| ![Venta con una orden en curso](docs/img/venta.png) | ![Comandas en cocina con su estado y atraso](docs/img/cocina.png) |
+| **Mesas** | **Caja** |
+| ![Mapa de mesas por zonas](docs/img/mesas.png) | ![Corte parcial e historial de cortes](docs/img/caja.png) |
+| **Receta: costo, margen y cuántas alcanzan** | **Inventario** |
+| ![Editor de recetas con costo y margen](docs/img/receta.png) | ![Inventario con el historial de un insumo](docs/img/inventario.png) |
+| **Ticket** | **Modo oscuro** |
+| ![Vista previa de un ticket de 58 mm](docs/img/ticket.png) | ![Venta en modo oscuro](docs/img/venta-oscuro.png) |
 
 ## Instalación
 

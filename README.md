@@ -18,13 +18,13 @@
   <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-512BD4">
   <img alt="Avalonia 12" src="https://img.shields.io/badge/Avalonia-12-8B44AC">
   <img alt="EF Core + SQLite" src="https://img.shields.io/badge/EF%20Core-SQLite-003B57">
-  <img alt="pruebas" src="https://img.shields.io/badge/pruebas-1100%2B%20pasando-2E7D32">
+  <img alt="pruebas" src="https://img.shields.io/badge/pruebas-1200%2B%20pasando-2E7D32">
   <img alt="estado" src="https://img.shields.io/badge/estado-beta-orange">
 </p>
 
 <!-- GIF: docs/img/flujo-venta.gif — una venta de principio a fin, 10 a 15 segundos -->
 
-> **English summary.** Koma is a desktop point-of-sale system for independent restaurants, cafés and pizzerias. It tracks inventory through recipes, so every menu item shows how many servings are left; it sends orders to the kitchen, manages tables, cash shifts with blind counts, thermal-printer tickets and PDF reports, and works fully offline on a single computer. Built with .NET 10, Avalonia 12, EF Core + SQLite and Clean Architecture, covered by more than 1,100 automated tests, and updated automatically through Velopack. This repository hosts the installer, the documentation and the release notes; the source code is private and available on request.
+> **English summary.** Koma is a desktop point-of-sale system for independent restaurants, cafés and pizzerias. It tracks inventory through recipes, so every menu item shows how many servings are left; it sends orders to the kitchen, manages tables, cash shifts with blind counts, thermal-printer tickets and PDF reports, and works fully offline on a single computer. Built with .NET 10, Avalonia 12, EF Core + SQLite and Clean Architecture, covered by more than 1,200 automated tests, and updated automatically through Velopack. This repository hosts the installer, the documentation and the release notes; the source code is private and available on request.
 
 ---
 
@@ -39,16 +39,16 @@ Koma calcula cuántas piezas de cada platillo puedes vender con el stock de sus 
 - **Venta rápida con teclado**: categorías con F1–F9, búsqueda con Ctrl+F y cobro con Enter. En efectivo calcula el cambio, y también acepta tarjeta y transferencia, con los datos bancarios del negocio.
 - **Inventario por recetas**: cada producto muestra cuántas piezas quedan y cuál ingrediente lo limita, y avisa cuando quedan pocas. Maneja preparaciones intermedias (salsas, masas, jarabes) que se producen por lote.
 - **Costo y margen reales**: costo promedio ponderado por compra, y el margen de cada platillo en el editor de recetas y en los reportes.
-- **Cocina**: comandas con estado *enviada → lista → entregada*, notas por platillo y aviso visual cuando una comanda se atrasa.
-- **Mesas y mostrador**: mapa de mesas por zonas, o venta para llevar, o ambos. Las cuentas se pueden dividir, transferir y juntar.
-- **Caja y turnos**: apertura y cierre con **conteo ciego**, entradas y salidas de efectivo, relevo entre cajeros y fondo para el siguiente turno.
+- **Cocina**: comandas con estado *en preparación → preparada → entregada*, un botón con el siguiente paso por pieza, notas por platillo y aviso cuando una comanda se atrasa.
+- **Mesas y mostrador**: mapa de mesas por zonas, o venta para llevar, o ambos. Las cuentas se pueden dividir, pasar a otra mesa y juntar.
+- **Caja y turnos**: apertura y cierre con **conteo ciego**, entradas y salidas de efectivo, relevo guiado entre cajeros, fondo para el siguiente turno e historial de cortes.
 - **Usuarios y permisos**: dueño, encargado, cajero y mesero. Si alguien no tiene permiso, otro autoriza ahí mismo con su PIN.
 - **Tickets**: impresoras térmicas ESC/POS (USB o red), comanda impresa opcional, cajón de dinero, vista previa y PDF.
 - **Reportes** por periodo en pantalla, PDF y CSV: ventas, productos, costo y margen, cancelaciones, mermas y consumo. Con respaldo externo, el corte de cada turno se guarda solo en PDF.
 - **Respaldos automáticos** verificados, con copia a USB, OneDrive, Google Drive o Dropbox, y otro respaldo antes de cada actualización.
 - **Carga del menú desde Excel** con una plantilla que muestra los errores antes de importar.
 - **Ayuda en cada pantalla** con F10, pensada para cajeros nuevos.
-- **Temas de color** con contraste revisado.
+- **Apariencia**: cinco paletas de color, modo claro u oscuro, tres tipos y tres tamaños de letra. El contraste y que ningún texto se corte se revisan con pruebas automáticas.
 - **Una sola computadora, sin internet**: solo lo necesita para actualizarse y para el respaldo en la nube.
 
 ## Capturas
@@ -84,7 +84,7 @@ Sustituir por las capturas reales tomadas con la demo (demo.ps1):
 | Interfaz | Avalonia 12 · CommunityToolkit.Mvvm |
 | Datos | EF Core · SQLite (WAL) |
 | Arquitectura | Clean Architecture: Domain, Application, Infrastructure, Desktop |
-| Pruebas | xUnit · Avalonia Headless · más de 1,100 pruebas |
+| Pruebas | xUnit · Avalonia Headless · más de 1,200 pruebas |
 | Distribución | Velopack · GitHub Releases |
 
 **Decisiones técnicas**
@@ -101,7 +101,7 @@ Los detalles, con diagramas, están en **[Arquitectura](docs/ARQUITECTURA.md)**.
 
 ## Estado y lo que sigue
 
-Beta pública. Próximos pasos: pulido de la interfaz, impresora de cocina separada, pantalla de cocina en otro dispositivo de la red local, propinas, logo del negocio en los tickets y firma del instalador.
+Beta pública. Próximos pasos: impresora de cocina separada, pantalla de cocina en otro dispositivo de la red local, propinas, logo del negocio en los tickets y firma del instalador.
 
 ## Código fuente
 

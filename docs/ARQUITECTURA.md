@@ -37,7 +37,7 @@ flowchart TB
   DESK -->|"conecta todo al arrancar"| INF
   DESK --> APP
   DEMO["Koma.Demo — genera un mes de operación ficticia"] --> INF
-  TESTS["Koma.Tests — más de 1,100 pruebas"] -.-> DESK
+  TESTS["Koma.Tests — más de 1,200 pruebas"] -.-> DESK
 ```
 
 Las flechas apuntan siempre **hacia adentro**: Domain no conoce a nadie, Application solo conoce a Domain, e Infrastructure y Desktop conocen a las de adentro, pero no al revés.
@@ -87,7 +87,7 @@ flowchart TD
 
   C -->|"lo que no se había enviado"| F
   E --> F["Descuenta los insumos según la receta<br/>(un movimiento de inventario por insumo)"]
-  F --> G["Comanda en cocina<br/>enviada → lista → entregada"]
+  F --> G["Comanda en cocina<br/>en preparación → preparada → entregada"]
 
   D --> H["Cobrar la cuenta al terminar<br/>(completa o dividida)"]
   C --> T["Ticket: impresora térmica, vista previa o PDF"]
@@ -150,11 +150,12 @@ La configuración de cada computadora vive en archivos JSON junto a los datos (`
 
 ## 8. Pruebas
 
-Más de 1,100 pruebas con xUnit, que se ejecutan en Release antes de cada publicación:
+Más de 1,200 pruebas con xUnit, que se ejecutan en Release antes de cada publicación:
 
 - reglas del dominio y casos de uso;
 - persistencia contra SQLite real, incluidas migraciones, respaldos y restauración;
 - ViewModels y pantallas sin ventana (Avalonia Headless);
 - generación de tickets ESC/POS, importación de Excel (exportar e importar da cero cambios) y reportes;
-- contraste de los temas de color y que no queden textos fijos en las vistas;
+- contraste de los temas de color (5 paletas, claro y oscuro) y que no queden textos fijos en las vistas;
+- pantallas a 1366, 1536 y 1920 px en los tres tamaños de letra, sin textos cortados ni palabras partidas;
 - el historial completo de la demo, generado con los casos de uso reales.

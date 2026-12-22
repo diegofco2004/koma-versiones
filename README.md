@@ -6,6 +6,8 @@
 </p>
 
 <p align="center">
+  <a href="https://diegofco2004.github.io/koma-versiones/demo/"><b>▶ Probar la demo en el navegador</b></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/diegofco2004/koma-versiones/releases/latest/download/Koma-win-Setup.exe"><b>⬇ Descargar para Windows</b></a>
   &nbsp;·&nbsp;
   <a href="docs/MANUAL.md">Manual de uso</a>
